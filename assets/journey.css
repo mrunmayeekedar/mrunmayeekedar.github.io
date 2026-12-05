@@ -1005,3 +1005,46 @@ body { background: var(--bg); color: var(--ink); }
   .me5 em { font-size: 12px; }
 }
 @media print { .me5 { display: none; } }
+
+/* hero: positioning line (Dec 2026) */
+.hero5 h1 .hw { color: var(--coral); }
+.pj-more { grid-column: span 8; background: var(--surface); border-radius: 22px; padding: clamp(20px, 2.4vw, 30px); box-shadow: 0 1px 0 rgba(31,36,64,.04), 0 0 0 1px rgba(31,36,64,.06); display: flex; flex-direction: column; }
+.pj-more > p { margin: 6px 0 0; color: var(--ink-2); font-size: 15px; }
+.pj-list { margin-top: 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 24px; }
+.pj-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto; column-gap: 12px; align-items: center; padding: 14px 0; border-top: 1px solid var(--line); }
+.pj-list a b { font-family: var(--display); font-weight: 800; font-size: 18px; letter-spacing: -.02em; color: var(--ink); }
+.pj-list a span { grid-row: 2; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+.pj-list a svg { grid-row: 1 / span 2; grid-column: 2; color: var(--ink-3); transition: transform .3s var(--ease), color .3s; }
+.pj-list a:hover svg { transform: translateX(4px); color: var(--coral); }
+@media (max-width: 1000px) { .pj-more { grid-column: span 6; } .pj-list { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .pj-more { grid-column: auto; } }
+
+/* see all projects + all projects page (Dec 2026) */
+.all-proj { display: flex; justify-content: center; margin-top: clamp(28px, 4vw, 44px); }
+.all-proj .hb { gap: 10px; }
+.allp-top { padding-top: clamp(110px, 12vw, 150px); }
+.allp-back { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--ink-2); margin-bottom: 22px; }
+.allp-back:hover { color: var(--ink); }
+.allp-top .lbl { display: flex; }
+.allp-h { font-family: var(--display); font-weight: 800; font-size: clamp(20px, 1.8vw, 26px); letter-spacing: -.02em; color: var(--ink); margin: clamp(44px, 6vw, 68px) 0 0; }
+.allp-h + .pgrid { margin-top: 20px; }
+
+/* spacing pass (Dec 2026): one section rhythm, hero fits its content, cards use their space */
+:root { --sec: clamp(64px, 7vw, 100px); }
+.hero5 { height: auto; min-height: 0; }
+.paint5 .hgrid { min-height: 0; padding-top: clamp(96px, 10vw, 120px); padding-bottom: clamp(16px, 2vw, 32px); }
+.work5 { padding: var(--sec) 0; }
+.story { padding: var(--sec) 0; }
+.about5 { padding: var(--sec) 0; }
+.sketch { padding: var(--sec) 0; }
+.contact5 { padding: clamp(80px, 9vw, 120px) 0 96px; }
+.pj.big:nth-child(2) .pj-body { flex: 0 0 auto; }
+.pj-more .pj-list { flex: 1; grid-auto-rows: 1fr; }
+.pj-all { align-self: flex-start; margin-top: 22px; display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px; background: var(--ink); color: #fff; font-weight: 600; font-size: 15px; transition: transform .3s var(--spring), background .2s; }
+.pj-all:hover { transform: translateY(-2px); background: #2c3357; }
+@media (max-width: 1000px) { .pj-more .pj-list { grid-auto-rows: auto; } }
+/* case study pages: clear the name badge, no stacked gap before "Next project" */
+.inner .cs-head { padding-top: clamp(96px, 9vw, 116px); }
+.inner .cs-head .back { margin-bottom: clamp(20px, 2.4vw, 32px); }
+.inner .cs-content > .cs-section:last-child { padding-bottom: 0; }
+.inner .cs-body { padding-bottom: clamp(48px, 6vw, 72px); }
