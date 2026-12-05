@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1130" font-family="Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#1f2440" flood-opacity=".18"/></filter>
+    <filter id="sh2" x="-10%" y="-10%" width="120%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#1f2440" flood-opacity=".16"/></filter>
+  </defs>
+  <rect width="1600" height="1130" fill="#e9eefb"/>
+  <circle cx="1380" cy="140" r="260" fill="#dce4fa"/>
+  <circle cx="160" cy="1040" r="220" fill="#dce4fa"/>
+
+  <!-- console window -->
+  <g filter="url(#sh)">
+    <rect x="150" y="150" width="1300" height="830" rx="26" fill="#ffffff"/>
+  </g>
+  <rect x="150" y="150" width="1300" height="64" rx="26" fill="#f6f7fb"/>
+  <rect x="150" y="190" width="1300" height="24" fill="#f6f7fb"/>
+  <circle cx="196" cy="182" r="8" fill="#e8613f"/><circle cx="224" cy="182" r="8" fill="#f5b83d"/><circle cx="252" cy="182" r="8" fill="#9bd3a8"/>
+  <rect x="560" y="168" width="480" height="28" rx="14" fill="#ffffff" stroke="#e3e6f0"/>
+  <text x="800" y="188" text-anchor="middle" font-size="15" fill="#9a9bab">console.example.com</text>
+
+  <!-- sidebar -->
+  <rect x="150" y="214" width="230" height="766" fill="#fafbfd"/>
+  <rect x="150" y="214" width="230" height="766" fill="none"/>
+  <rect x="186" y="246" width="34" height="34" rx="10" fill="#1f2440"/>
+  <path d="M203 254 l10 4 v8 c0 6 -4 10 -10 12 c-6 -2 -10 -6 -10 -12 v-8 z" fill="none" stroke="#fff" stroke-width="2.4"/>
+  <text x="232" y="270" font-size="18" font-weight="700" fill="#1f2440">Console</text>
+  <g font-size="16" fill="#555a72">
+    <rect x="174" y="312" width="182" height="40" rx="10" fill="#eaf0fd"/>
+    <text x="196" y="338" fill="#1f2440" font-weight="600">Overview</text>
+    <text x="196" y="392">Activity</text>
+    <text x="196" y="440">Inventory</text>
+    <text x="196" y="488">Requests</text>
+    <text x="196" y="536">Policies</text>
+    <text x="196" y="584">Audit trail</text>
+  </g>
+
+  <!-- header -->
+  <text x="430" y="292" font-size="40" font-weight="800" fill="#1f2440" letter-spacing="-1">What needs me?</text>
+  <text x="430" y="330" font-size="18" fill="#555a72">4 open · 2 urgent</text>
+
+  <!-- list -->
+  <g font-size="18">
+    <g>
+      <rect x="430" y="364" width="560" height="104" rx="16" fill="#fff" stroke="#e8eaf2"/>
+      <rect x="430" y="364" width="7" height="104" rx="3" fill="#c93a2b"/>
+      <text x="462" y="398" font-size="13" font-weight="700" fill="#c93a2b" letter-spacing="1">DECIDE · 4 MIN AGO</text>
+      <text x="462" y="428" font-weight="600" fill="#1f2440">Research Agent wants to write</text>
+      <text x="462" y="452" font-weight="600" fill="#1f2440">to the customer database</text>
+      <rect x="860" y="398" width="104" height="38" rx="19" fill="#1f2440"/>
+      <text x="912" y="423" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Decide</text>
+    </g>
+    <g>
+      <rect x="430" y="484" width="560" height="104" rx="16" fill="#fff" stroke="#e8eaf2"/>
+      <rect x="430" y="484" width="7" height="104" rx="3" fill="#c93a2b"/>
+      <text x="462" y="518" font-size="13" font-weight="700" fill="#c93a2b" letter-spacing="1">RESOLVE · 20 MIN AGO</text>
+      <text x="462" y="548" font-weight="600" fill="#1f2440">Gateway in eu-west stopped</text>
+      <text x="462" y="572" font-weight="600" fill="#1f2440">sending activity</text>
+      <rect x="860" y="518" width="104" height="38" rx="19" fill="#fff" stroke="#c9ccda"/>
+      <text x="912" y="543" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2440">Resolve</text>
+    </g>
+    <g>
+      <rect x="430" y="604" width="560" height="104" rx="16" fill="#fff" stroke="#e8eaf2"/>
+      <rect x="430" y="604" width="7" height="104" rx="3" fill="#b26a00"/>
+      <text x="462" y="638" font-size="13" font-weight="700" fill="#b26a00" letter-spacing="1">REVIEW · 1 HR AGO</text>
+      <text x="462" y="668" font-weight="600" fill="#1f2440">16 new tools found this week,</text>
+      <text x="462" y="692" font-weight="600" fill="#1f2440">none checked yet</text>
+      <rect x="860" y="638" width="104" height="38" rx="19" fill="#fff" stroke="#c9ccda"/>
+      <text x="912" y="663" text-anchor="middle" font-size="15" font-weight="600" fill="#1f2440">Review</text>
+    </g>
+    <g>
+      <rect x="430" y="724" width="560" height="104" rx="16" fill="#fff" stroke="#e8eaf2"/>
+      <rect x="430" y="724" width="7" height="104" rx="3" fill="#2f6bd8"/>
+      <text x="462" y="758" font-size="13" font-weight="700" fill="#2f6bd8" letter-spacing="1">INVESTIGATE · 3 HR AGO</text>
+      <text x="462" y="788" font-weight="600" fill="#1f2440">Sales Assistant was blocked</text>
+      <text x="462" y="812" font-weight="600" fill="#1f2440">from sending a file outside</text>
+      <rect x="860" y="758" width="104" height="38" rx="19" fill="#fff" stroke="#c9ccda"/>
+      <text x="912" y="783" text-anchor="middle" font-size="14" font-weight="600" fill="#1f2440">Investigate</text>
+    </g>
+  </g>
+
+  <!-- right column -->
+  <text x="1030" y="392" font-size="22" font-weight="800" fill="#1f2440">Am I covered?</text>
+  <g font-size="16" fill="#555a72">
+    <text x="1030" y="440">Agents under a policy</text><text x="1400" y="440" text-anchor="end" font-weight="700" fill="#1f2440">90%</text>
+    <rect x="1030" y="452" width="370" height="10" rx="5" fill="#eef0f6"/><rect x="1030" y="452" width="333" height="10" rx="5" fill="#1f8a55"/>
+    <text x="1030" y="508">Gateways reporting</text><text x="1400" y="508" text-anchor="end" font-weight="700" fill="#1f2440">13 of 14</text>
+    <rect x="1030" y="520" width="370" height="10" rx="5" fill="#eef0f6"/><rect x="1030" y="520" width="344" height="10" rx="5" fill="#c93a2b"/>
+    <text x="1030" y="576">Tools reviewed</text><text x="1400" y="576" text-anchor="end" font-weight="700" fill="#1f2440">0 of 16</text>
+    <rect x="1030" y="588" width="370" height="10" rx="5" fill="#fff3de"/>
+  </g>
+  <rect x="1030" y="640" width="370" height="188" rx="16" fill="#f6f7fb"/>
+  <text x="1054" y="680" font-size="13" font-weight="700" fill="#9a9bab" letter-spacing="1">WHO USES THIS</text>
+  <g font-size="15" font-weight="600">
+    <rect x="1054" y="700" width="120" height="34" rx="17" fill="#fff" stroke="#e3e6f0"/><text x="1114" y="722" text-anchor="middle" fill="#1f2440">Control</text>
+    <rect x="1184" y="700" width="120" height="34" rx="17" fill="#fff" stroke="#e3e6f0"/><text x="1244" y="722" text-anchor="middle" fill="#1f2440">Service</text>
+    <rect x="1054" y="744" width="120" height="34" rx="17" fill="#fff" stroke="#e3e6f0"/><text x="1114" y="766" text-anchor="middle" fill="#1f2440">Platform</text>
+    <rect x="1184" y="744" width="120" height="34" rx="17" fill="#fff" stroke="#e3e6f0"/><text x="1244" y="766" text-anchor="middle" fill="#1f2440">Security</text>
+    <rect x="1314" y="700" width="70" height="78" rx="17" fill="#1f2440"/><text x="1349" y="746" text-anchor="middle" fill="#fff" font-size="20">+2</text>
+  </g>
+
+  <!-- floating rule card -->
+  <g filter="url(#sh2)">
+    <rect x="1100" y="868" width="400" height="160" rx="20" fill="#1f2440"/>
+  </g>
+  <text x="1128" y="906" font-size="13" font-weight="700" fill="#f5b83d" letter-spacing="1">DESIGN RULE</text>
+  <text x="1128" y="942" font-size="17" fill="#fff" font-family="Menlo, Consolas, monospace">waiting for a yes/no</text>
+  <text x="1128" y="972" font-size="17" fill="#9bb3f0" font-family="Menlo, Consolas, monospace">→ action: Decide</text>
+  <text x="1128" y="1002" font-size="17" fill="#9bb3f0" font-family="Menlo, Consolas, monospace">→ color: red</text>
+</svg>
