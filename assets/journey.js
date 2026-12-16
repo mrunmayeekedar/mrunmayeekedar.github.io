@@ -191,7 +191,7 @@
       tg.innerHTML = ''; tg.style.display = s.tags ? '' : 'none';
       (s.tags || []).forEach(function (t) { var c = document.createElement('span'); c.textContent = t; tg.appendChild(c); });
       card.querySelector('.when').textContent = s.when;
-      card.querySelector('.count').textContent = String(i + 1).padStart(2, '0') + ' / ' + String(data.length).padStart(2, '0');
+      card.querySelector('.count').textContent = (i + 1) + ' of ' + data.length;
       card.querySelector('h3').textContent = s.h;
       card.querySelector('p').textContent = s.t;
       var ph = card.querySelector('.ph'); ph.style.display = s.img ? '' : 'none'; if (s.img) ph.querySelector('img').src = s.img;
@@ -299,7 +299,7 @@
       if (bar) bar.style.width = (12 + p * 88) + '%';
       var idx = 0, mid = strip.scrollLeft + strip.clientWidth * .25;
       pols.forEach(function (f, i) { if (f.offsetLeft <= mid) idx = i; });
-      if (cnt) cnt.textContent = String(idx + 1).padStart(2, '0') + ' / ' + String(pols.length).padStart(2, '0');
+      if (cnt) cnt.textContent = (idx + 1) + ' of ' + pols.length;
     }
     strip.addEventListener('scroll', upd, { passive: true }); upd();
     function by(dir) { var w = pols[0] ? pols[0].offsetWidth + 28 : 300; strip.scrollBy({ left: dir * w * 2, behavior: reduce ? 'auto' : 'smooth' }); }

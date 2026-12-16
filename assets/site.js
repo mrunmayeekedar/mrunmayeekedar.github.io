@@ -131,3 +131,22 @@
 
   initPage(document);
 })();
+
+/* Header hides while scrolling down and slides back when scrolling up. */
+(function () {
+  var last = window.scrollY, ticking = false;
+  function update() {
+    var y = window.scrollY, b = document.body;
+    if (y < 80) b.classList.remove('nav-hidden');
+    else if (y > last + 6) b.classList.add('nav-hidden');
+    else if (y < last - 6) b.classList.remove('nav-hidden');
+    if (Math.abs(y - last) > 6 || y < 80) last = y;
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; requestAnimationFrame(update); }
+  }, { passive: true });
+  document.addEventListener('focusin', function (e) {
+    if (e.target.closest && e.target.closest('.pill, .me5')) document.body.classList.remove('nav-hidden');
+  });
+})();
